@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SimpleCharacterEditor",
+	"Description": "Base system to edit data assets in a world",
+	"Category": "Other",
+	"Author": "Louis Lamontagne",
+	"CanContainContent": false,
+	"Modules":
+	[
+		{
+			"Name": "SimpleCharacterEditor",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "SimpleCharacterEditorEd",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
